@@ -12,7 +12,7 @@ local CaveAchievement = {
     Title = "The Cave",
     Desc = "Deep in the Hotel!",
     Reason = 'Play "The Cave" Theme.',
-    Image = "https://github.com/GmdRipper/DoorsModes/blob/main/TheCaveAchivement.jpg?raw=true",
+    Image = "rbxassetid://86412761447307",
 }
 local Achievements = loadstring(game:HttpGet(
     "https://raw.githubusercontent.com/MuhXd/Models/main/RegularVynixu's%20Achievement%20Modifyer"
